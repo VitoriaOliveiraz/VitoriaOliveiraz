@@ -68,8 +68,6 @@ Java (back-end) · TypeScript · Docker · APIs REST
   JavaScript · TypeScript · Node.js · Java (growing)
 </p>
 
-<p align="center"><i>Better 1% every day than 100% once a year.</i></p>
-
 ## 🌻 About me
 
 Developer with 2+ year of professional JavaScript experience, building a solid back-end foundation: REST APIs, TypeScript and Java, gradually transitioning to Java as my primary language.
