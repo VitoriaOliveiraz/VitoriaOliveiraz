@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Aberta%20a%20oportunidades-F5B800?style=flat" alt="Aberta a oportunidades"/>
 </p>
 
-<p align="center"><i>Melhor 1% a cada dia do que 100% ao ano.</i></p>
+<p align="center"><i>Esse cantinho tem mais de mim!.</i></p>
 
 ---
 
